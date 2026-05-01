@@ -3,13 +3,13 @@ import { View, Text, StyleSheet } from 'react-native';
 
 const App: React.FC = () => { 
   return ( 
-    <View style={styles.container}> 
-      <Text>Open up App.js to start working on your app!</Text> 
+    <View style={styles.container}>
+      <Text>CLASE 2</Text> 
+      <Text>Ejercicio 2.1.1: ¡Hola Mundo!</Text>
+      <Text>¡Hola Mundo!</Text> 
     </View> 
   ); 
 };
-
-export default App; 
 
 const styles = StyleSheet.create({ 
   container: { 
@@ -19,3 +19,5 @@ const styles = StyleSheet.create({
     backgroundColor: 'white', 
   }, 
 });
+
+export default App; 
