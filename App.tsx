@@ -5,7 +5,7 @@ const App: React.FC = () => {
   return ( 
     <View style={styles.container}>
       <Text>CLASE 2</Text> 
-      <Text>Ejercicio 2.1.2: Agragamos ciudad</Text>
+      <Text>Ejercicio 2.1.3: Cambiamos Color</Text>
       <Text>¡Hola Mundo!</Text> 
       <Text>Capital Federal</Text> 
     </View> 
@@ -17,7 +17,7 @@ const styles = StyleSheet.create({
     flex: 1, 
     justifyContent: 'center',  
     alignItems: 'center', 
-    backgroundColor: 'white', 
+    backgroundColor: 'lightblue', 
   }, 
 });
 
