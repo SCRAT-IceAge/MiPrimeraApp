@@ -1,13 +1,6 @@
 import React from 'react'; 
-import { View, Text, StyleSheet } from 'react-native'; 
-
-const Bienvenida: React.FC = () => { 
-  return(
-    <View>
-      <Text>¡Bienvenido a mi App!</Text>
-    </View>
-  );
-}
+import { View, Text, StyleSheet } from 'react-native';
+import Bienvenida from './Components/Bienvenida'
 
 const App: React.FC = () => { 
   return ( 
@@ -15,7 +8,6 @@ const App: React.FC = () => {
       <Text>CLASE 2</Text> 
       <Text>Ejercicio 2.2.1: Agregamos FC Bienvenida en Archivo</Text>
       <Bienvenida/> 
- 
     </View> 
   ); 
 };
