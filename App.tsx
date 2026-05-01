@@ -5,8 +5,9 @@ const App: React.FC = () => {
   return ( 
     <View style={styles.container}>
       <Text>CLASE 2</Text> 
-      <Text>Ejercicio 2.1.1: ¡Hola Mundo!</Text>
+      <Text>Ejercicio 2.1.2: Agragamos ciudad</Text>
       <Text>¡Hola Mundo!</Text> 
+      <Text>Capital Federal</Text> 
     </View> 
   ); 
 };
