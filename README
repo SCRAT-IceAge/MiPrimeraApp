@@ -1,30 +1,6 @@
-                    RESUMEN UTIL DE CLASE 1
+                                        RESUMEN UTIL DE CLASE 2
 ______________________________________________________________________________________________________
-                ¿Cómo conectar el celular a la computadora para hacer una app? (6)
+            CREAMOS UNA PANTALLA EN REACT NATIVE USANDO COMPONENTES FUNCIONALES, JSX, ESTILOS BÁSICOS
 ______________________________________________________________________________________________________
-1) Preparación: Tener Node.js instalado y el celular con Expo Go en la misma red Wi-Fi que la PC.
+2.1) App Básica
 
-2)Creación: Ejecutar npx create-expo-app para generar el proyecto con la estructura base.
-
-3)Configuración de Red: Definir la IP local de la PC (ej. 192.168.0.103) para que el celular sepa dónde buscar el código.
-
-4)Arranque: Ejecutar npx expo start --lan para levantar el servidor de Metro (el Bundler).
-
-5)Vinculación: Escanear el código QR con el celular para descargar el "paquete" de JavaScript.
-
-6)Desarrollo en vivo: Modificar el código en el editor, guardar y ver los cambios al instante en el móvil.
-______________________________________________________________________________________________________
-______________________________________________________________________________________________________
-
-COMO RECONECTAR EL CEL A LA COMPU???
-______________________________________________________________________________________________________
-
-1) npx expo start (Inicia el servidor)
-
-2) escanea el QR
-
-______________________________________________________________________________________________________
-
-NOTA: SI EL WIFI DA PROBLEMAS
-
-npx expo start --tunnel
