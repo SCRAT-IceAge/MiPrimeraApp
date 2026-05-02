@@ -7,9 +7,9 @@ const App: React.FC = () => {
   return ( 
     <View style={styles.container}>
       <Text>CLASE 2</Text> 
-      <Text>Ejercicio 2.2.2.2: Bienvenida + Saludo</Text>
-      <Bienvenida/> 
-      <Saludo/>
+      <Text>Ejercicio 2.2.2.3: Usar Bienvenida x2</Text>
+      <Bienvenida/>
+      <Bienvenida/>
     </View> 
   ); 
 };
