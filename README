@@ -17,3 +17,5 @@ NOTA** Se agregan:  BienvenidaComponent => Bienvenida, BienvenidaProps, Bienveni
                     RotuloComponent => Roluto, RotuloStyles
                     SaludoComponent => Saludo, SaludoProps, SaludoStyles
 2.3.2.1) poner imagen de Gato Fuera del Archivo
+
+2.4) Poner Fondo 'lightgreen', tamanio texto, borde a los textos

@@ -5,7 +5,7 @@ Tratar de NO usar TextJustify*/
 const styles = StyleSheet.create({ 
   clase: { 
     color:'red',
-    fontSize: 40,
+    fontSize: 30,
     fontWeight: 'bold',
     textAlign: 'center',
     marginBottom: 30,

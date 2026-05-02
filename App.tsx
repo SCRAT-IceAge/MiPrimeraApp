@@ -11,11 +11,11 @@ import Imagen from     './Components/ImageComponent/Imagen';
 const App: React.FC = () => { 
   return ( 
     <View style={styles.container}>
-      <Rotulo/>
-      <Saludo/>
-      <Bienvenida edad = {45}/>
-      <Bienvenida nombre = "Negro"/>
-      <Imagen/>
+      <View style={styles.borde}><Rotulo/></View>
+      <View style={styles.borde}><Saludo/></View>
+      <View style={styles.borde}><Bienvenida edad = {45}/></View>
+      <View style={styles.borde}><Bienvenida nombre = "Negro"/></View>
+      <View style={styles.borde}><Imagen/></View>
     </View> 
   ); 
 };
@@ -25,8 +25,16 @@ const styles = StyleSheet.create({
     flex: 1, 
     justifyContent: 'center',  
     alignItems: 'center', 
-    backgroundColor: 'lightblue',
-  }, 
+    backgroundColor: 'lightgreen',
+    borderWidth: 8,
+  },
+  borde:{
+    borderWidth: 10,
+    borderColor: 'blue',
+    borderStyle: 'solid',
+    borderRadius:40,
+  },
+
 });
 
 export default App; 
