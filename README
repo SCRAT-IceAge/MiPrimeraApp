@@ -10,3 +10,9 @@ ________________________________________________________________________________
 2.2.2) Crear FC Bienvenida fuera de App.tsx
 2.2.2.1)        Bienvenida = ¡Hola! Esta es mi Primera Pantalla
 2.2.2.2) Crear y agregar FC Saludo
+2.2.2.3) Usar Bienvenida x2
+
+2.3.1) Usar PROPS para darle nombre? a FC Bienvenida
+NOTA** Se agregan:  BienvenidaComponent => Bienvenida, BienvenidaProps, BienvenidaStyles
+                    RotuloComponent => Roluto, RotuloProps, RotuloStyles
+                    SaludoComponent => Saludo, SaludoProps, SaludoStyles

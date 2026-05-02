@@ -1,15 +1,16 @@
 import React from 'react'; 
 import { View, Text, StyleSheet } from 'react-native';
-import Bienvenida from './Components/Bienvenida'
-import Saludo from './Components/Saludo'
+import Bienvenida from  './Components/BienvenidaComponent/Bienvenida'
+import Saludo from      './Components/SaludoComponent/Saludo'
+import Rotulo from      './Components/RotuloComponent/Rotulo'
 
 const App: React.FC = () => { 
   return ( 
     <View style={styles.container}>
-      <Text>CLASE 2</Text> 
-      <Text>Ejercicio 2.2.2.3: Usar Bienvenida x2</Text>
+      <Rotulo/>
+      <Saludo/>
       <Bienvenida/>
-      <Bienvenida/>
+      <Bienvenida nombre="Negro"/>
     </View> 
   ); 
 };
