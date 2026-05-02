@@ -8,6 +8,7 @@ const BienvenidaStyle = StyleSheet.create({
     fontSize: 30,
     fontWeight: 'bold',
     textAlign: 'center',
+    marginBottom:30,
   },
 });
 
