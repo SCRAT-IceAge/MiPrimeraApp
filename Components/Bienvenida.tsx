@@ -1,10 +1,10 @@
 import React from 'react'; 
-import { View, Text, StyleSheet } from 'react-native'; 
+import { View, Text} from 'react-native'; 
 
 const Bienvenida: React.FC = () => { 
   return(
     <View>
-      <Text>¡Bienvenido a mi App!</Text>
+      <Text>¡Hola! Esta es mi Primera Pantalla</Text>
     </View>
   );
 }

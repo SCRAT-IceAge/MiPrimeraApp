@@ -6,7 +6,7 @@ const App: React.FC = () => {
   return ( 
     <View style={styles.container}>
       <Text>CLASE 2</Text> 
-      <Text>Ejercicio 2.2.1: Agregamos FC Bienvenida en Archivo</Text>
+      <Text>Ejercicio 2.2.2.1: Bienvenida = ¡Hola! Esta es mi Primera Pantalla</Text>
       <Bienvenida/> 
     </View> 
   ); 
