@@ -1,5 +1,6 @@
 type BienvenidaProps = { 
-nombre?: string; 
+nombre?: string;
+edad?: number;
 }; 
 
 export default BienvenidaProps;

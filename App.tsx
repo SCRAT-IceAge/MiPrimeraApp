@@ -4,13 +4,15 @@ import Bienvenida from  './Components/BienvenidaComponent/Bienvenida'
 import Saludo from      './Components/SaludoComponent/Saludo'
 import Rotulo from      './Components/RotuloComponent/Rotulo'
 
+
+/*aca edad va como objeto, en Bienvenida va como numero*/
 const App: React.FC = () => { 
   return ( 
     <View style={styles.container}>
       <Rotulo/>
       <Saludo/>
-      <Bienvenida/>
-      <Bienvenida nombre="Negro"/>
+      <Bienvenida edad = {45}/>
+      <Bienvenida nombre = "Negro"/>
     </View> 
   ); 
 };
@@ -20,7 +22,7 @@ const styles = StyleSheet.create({
     flex: 1, 
     justifyContent: 'center',  
     alignItems: 'center', 
-    backgroundColor: 'lightblue', 
+    backgroundColor: 'lightblue',
   }, 
 });
 

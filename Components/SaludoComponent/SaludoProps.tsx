@@ -1,5 +1,5 @@
-type BienvenidaProps = { 
+type SaludoProps = { 
 nombre?: string; 
 };
 
-export default BienvenidaProps;
+export default SaludoProps;
